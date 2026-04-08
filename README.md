@@ -114,8 +114,6 @@ meet-ai/
       |--- server.ts
     |-- types/
       |--- index.ts
-  |- .env.example
-  |- .env/.env.local
   |- .gitignore
   |- .prettierignore
   |- .prettierrc.mjs
@@ -125,6 +123,7 @@ meet-ai/
   |- environment.d.ts
   |- eslint.config.mjs
   |- next.config.ts
+  |- package-lock.json
   |- package.json
   |- postcss.config.mjs
   |- tsconfig.json
